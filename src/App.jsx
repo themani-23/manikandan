@@ -12,14 +12,12 @@ function App() {
           </div>
 
           {/* Intro */}
-          <div className="space-y-4 text-gray-700 leading-relaxed">
-            <p>hi, welcome! Looficats is a SaaS startup built to solve real problems faced by businesses.</p>
-            <p>we focus on simple, useful tools, not just flashy tech. our goal is to reduce everyday stress at work.</p>
-            <p>our first product is <a href="#" className="text-blue-600 hover:text-blue-800 border-b border-transparent hover:border-blue-600 transition-colors">invoicesnapshot.com</a> to make invoice management quick and easy.</p>
+          <div className="text-gray-700 leading-relaxed">
+            <p>hi, welcome! Looficats is a SaaS startup built to solve real problems faced by businesses. we focus on simple, useful tools, not just flashy tech. our goal is to reduce everyday stress at work. our first product is <a href="#" className="text-blue-600 hover:text-blue-800 border-b border-transparent hover:border-blue-600 transition-colors">invoicesnapshot.com</a> to make invoice management quick and easy.</p>
           </div>
 
           {/* Problems We Solve */}
-          <div className="space-y-4">
+          <div className="">
             <p className="text-gray-700">we're solving issues like:</p>
             <div className="text-gray-600 space-y-1 ml-4">
               <p>- time-consuming invoice work</p>
@@ -31,9 +29,8 @@ function App() {
           </div>
 
           {/* Philosophy */}
-          <div className="space-y-4 text-gray-700">
-            <p>tech should make work easier, not harder. every feature we build is based on real problems.</p>
-            <p>more tools are coming soon. stay tuned!</p>
+          <div className="text-gray-700">
+            <p>tech should make work easier, not harder. every feature we build is based on real problems. more tools are coming soon. stay tuned!</p>
           </div>
 
           {/* Contact */}
