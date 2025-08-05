@@ -13,7 +13,7 @@ function App() {
 
           {/* Intro */}
           <div className="text-gray-700 leading-relaxed">
-            <p>hi, welcome! Looficats is a SaaS startup built to solve real problems faced by businesses. we focus on simple, useful tools, not just flashy tech. our goal is to reduce everyday stress at work. our first product is <a href="#" className="text-blue-600 hover:text-blue-800 border-b border-transparent hover:border-blue-600 transition-colors">invoicesnapshot.com</a> to make invoice management quick and easy.</p>
+            <p>hi, welcome! Looficats is a SaaS startup built to solve real problems faced by businesses. we focus on simple, useful tools, not just flashy tech. our goal is to reduce everyday stress at work. our first product is <a href="#" className="text-blue-600 hover:text-blue-800 border-b border-transparent hover:border-blue-600 transition-colors">snappinapp.com</a> to make invoice management quick and easy.</p>
           </div>
 
           {/* Problems We Solve */}
