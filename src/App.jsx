@@ -3,43 +3,66 @@ import './App.css'
 function App() {
   return (
     <div className="min-h-screen flex items-center justify-center p-4">
-      <div className="max-w-5xl bg-white p-8 md:p-12">
+      <div className="max-w-3xl bg-white p-8 md:p-12">
         <div className="space-y-6">
+
           {/* Header */}
-          <div className="flex items-center gap-3">
-            <h1 className="text-2xl font-semibold text-gray-900">LOOFICATS</h1>
-            <span className="bg-red-500 text-white text-xs px-2 py-1 rounded font-medium">saas</span>
+          <div>
+            <h1 className="text-2xl font-semibold text-gray-900">
+              Manikandan P
+            </h1>
+            <p className="text-gray-500 mt-1">
+              building useful things on the internet
+            </p>
           </div>
 
           {/* Intro */}
-          <div className="text-gray-700 leading-relaxed">
-            <p>hi, welcome! Looficats is a SaaS startup built to solve real problems faced by businesses. we focus on simple, useful tools, not just flashy tech. our goal is to reduce everyday stress at work. our first product is <a href="#" className="text-blue-600 hover:text-blue-800 border-b border-transparent hover:border-blue-600 transition-colors">snappinapp.com</a> to make invoice management quick and easy.</p>
-          </div>
+          <div className="text-gray-700 leading-relaxed space-y-4">
+            <p>
+              hi, i’m Manikandan. i like building software that quietly makes
+              work a little easier. not loud tools, not over-engineered systems —
+              just things that feel obvious once they exist.
+            </p>
 
-          {/* Problems We Solve */}
-          <div className="">
-            <p className="text-gray-700">we're solving issues like:</p>
-            <div className="text-gray-600 space-y-1 ml-4">
-              <p>- time-consuming invoice work</p>
-              <p>- data entry mistakes</p>
-              <p>- no real-time business info</p>
-              <p>- GST and compliance confusion</p>
-              <p>- slow workflows</p>
-            </div>
+            <p>
+              i spend most of my time thinking about problems people deal with
+              every day, especially around operations, finance, and internal
+              workflows. if something feels repetitive, confusing, or fragile,
+              i’m usually interested in fixing it.
+            </p>
           </div>
 
           {/* Philosophy */}
-          <div className="text-gray-700">
-            <p>tech should make work easier, not harder. every feature we build is based on real problems. more tools are coming soon. stay tuned!</p>
+          <div className="text-gray-700 leading-relaxed space-y-4">
+            <p>
+              i believe good software should reduce mental load. it should help
+              you move faster without making you think harder. when tools do
+              their job well, you almost forget they’re there.
+            </p>
+
+            <p>
+              i’m currently working on a few products and experiments, learning
+              in public, and iterating as i go. some ideas stick, some don’t —
+              that’s part of the process.
+            </p>
           </div>
 
           {/* Contact */}
           <div className="pt-6">
             <p className="text-gray-700">
-              want to try invoicesnapshot or share a problem?
+              if something here resonates, or you just want to say hi —
             </p>
-            <p>reach out <a href="mailto:hello@looficats.com" className="text-blue-600 hover:text-blue-800 border-b border-transparent hover:border-blue-600 transition-colors">hello@looficats.com</a></p>
+            <p>
+              reach me at{" "}
+              <a
+                href="mailto:manikandanpmail@gmail.com"
+                className="text-blue-600 hover:text-blue-800 border-b border-transparent hover:border-blue-600 transition-colors"
+              >
+                manikandanpmail@gmail.com
+              </a>
+            </p>
           </div>
+
         </div>
       </div>
     </div>
